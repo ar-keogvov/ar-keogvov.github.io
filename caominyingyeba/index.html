@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>草民影业_草民影业作品_独立影像制作公司</title>
+<meta name="description" content="草民影业是扎根城市街巷的独立影像制作公司，专注纪录片、短片、品牌影片与后期制作，以真实视角讲述普通人的故事。">
+<meta name="keywords" content="草民影业,独立影像制作,纪录片拍摄,短片创作,品牌影片">
+<meta property="og:title" content="草民影业_草民影业作品_独立影像制作公司">
+<meta property="og:description" content="草民影业专注纪录片、短片、品牌影片与后期制作，以真实视角讲述普通人的故事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16202b;
+  --ink-2:#2c3a49;
+  --muted:#5d6b7a;
+  --paper:#f4f7f8;
+  --card:#ffffff;
+  --brand:#0f6d6a;
+  --brand-2:#17a39c;
+  --brand-soft:#dff1ef;
+  --accent:#e2603f;
+  --line:#dde5e9;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,32,43,.08);
+  --max:1200px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.8rem,4.2vw,3rem);}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:1.125rem;}
+p{margin:0 0 1em;color:var(--muted);}
+.wrap{width:min(92%,var(--max));margin-inline:auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;}
+.logo .dot{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;flex:none;
+}
+nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav a{font-size:.95rem;color:var(--ink-2);padding:.3rem .1rem;border-bottom:2px solid transparent;transition:border-color .25s,color .25s;}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-color:var(--brand);}
+.menu-btn{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+@media (max-width:860px){
+  .menu-btn{display:inline-block;}
+  nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.8rem 0;}
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.2rem;width:min(92%,var(--max));margin-inline:auto;}
+  nav a{display:block;padding:.7rem .4rem;border-bottom:1px solid var(--line);}
+}
+
+/* 主视觉 */
+.hero{position:relative;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);overflow:hidden;}
+.hero::before{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:720px;max-height:720px;
+  background:radial-gradient(circle at center,rgba(23,163,156,.18),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;gap:2.2rem;grid-template-columns:1fr;align-items:center;position:relative;}
+@media (min-width:960px){.hero-grid{grid-template-columns:1.05fr .95fr;}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:#0b5654;transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,109,106,.28);}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(22,32,43,.82);color:#fff;
+  padding:.55rem .9rem;border-radius:12px;font-size:.82rem;backdrop-filter:blur(6px);
+}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;margin-top:2.2rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;}
+.stat b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0;}
+.section-head{max-width:62ch;margin-bottom:2rem;}
+.section-head .kicker{font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:.12em;text-transform:uppercase;}
+.section-head p{margin-top:.4rem;}
+
+/* 作品 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 240px;padding:.65rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.search-box .btn{padding:.62rem 1.1rem;}
+.result-tip{font-size:.88rem;color:var(--muted);margin-bottom:1rem;}
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d8d7;}
+.card:hover .thumb img{transform:scale(1.06);}
+.thumb{overflow:hidden;aspect-ratio:16/10;background:#e6edef;}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:.2rem .6rem;border-radius:6px;margin-bottom:.55rem;align-self:flex-start;}
+.card h3{margin-bottom:.35rem;}
+.card p{font-size:.9rem;margin-bottom:1rem;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--paper);
+  color:var(--ink-2);border-radius:999px;padding:.36rem .8rem;font-size:.84rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:700;}
+.empty{padding:2rem;text-align:center;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* 关于 */
+.about{background:linear-gradient(180deg,#ffffff 0%,var(--paper) 100%);}
+.about-grid{display:grid;gap:2rem;grid-template-columns:1fr;}
+@media (min-width:920px){.about-grid{grid-template-columns:1.1fr .9fr;align-items:center;}}
+.about-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.about-img img{aspect-ratio:3/4;object-fit:cover;width:100%;}
+.timeline{list-style:none;margin:1.6rem 0 0;padding:0;border-left:2px solid var(--brand-soft);}
+.timeline li{position:relative;padding:0 0 1.2rem 1.4rem;}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--brand-2);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);}
+.timeline b{display:block;color:var(--ink);font-size:.95rem;}
+.timeline span{font-size:.88rem;color:var(--muted);}
+
+/* 流程 */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;position:relative;transition:.25s;}
+.step:hover{border-color:var(--brand-2);transform:translateY(-4px);}
+.step .num{font-size:2rem;font-weight:800;color:var(--brand-soft);line-height:1;margin-bottom:.6rem;}
+.step h3{color:var(--ink);}
+.step p{font-size:.9rem;margin:0;}
+
+/* 声音/评价 */
+.voices{background:var(--ink);color:#e8eef1;}
+.voices h2,.voices .kicker{color:#fff;}
+.voices .kicker{color:var(--brand-2);}
+.voices p{color:#b8c6d0;}
+.voice-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+blockquote{
+  margin:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  border-radius:var(--radius);padding:1.4rem 1.3rem;font-size:.95rem;color:#d7e2e8;
+}
+blockquote cite{display:block;margin-top:.9rem;font-style:normal;font-size:.85rem;color:var(--brand-2);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:820px;}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.1rem .2rem;}
+details[open]{border-color:var(--brand-2);}
+summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s;}
+details[open] summary::after{content:"－";}
+details .answer{padding:0 1.1rem 1rem;font-size:.92rem;}
+details .answer p{margin:0;}
+
+/* 联系 */
+.contact-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+@media (min-width:880px){.contact-grid{grid-template-columns:1fr 1fr;}}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;}
+.contact-card h3{margin-bottom:1rem;}
+.contact-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.85rem;}
+.contact-card li{display:flex;gap:.7rem;font-size:.93rem;color:var(--ink-2);}
+.contact-card li b{color:var(--brand);flex:none;min-width:4.5em;}
+.form-row{display:grid;gap:.75rem;margin-bottom:.9rem;}
+.form-row label{font-size:.85rem;font-weight:700;color:var(--ink-2);}
+.form-row input,.form-row textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;background:var(--paper);
+  font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.form-row input:focus,.form-row textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);}
+.form-msg{font-size:.88rem;color:var(--brand);min-height:1.2em;}
+
+/* 页脚 */
+footer.site{background:#101a23;color:#9fb0bd;padding:2.6rem 0 1.8rem;}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer.site a{color:#9fb0bd;font-size:.9rem;display:block;padding:.22rem 0;transition:color .2s;}
+footer.site a:hover{color:var(--brand-2);}
+footer.site p{color:#8c9daa;font-size:.88rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#7a8b98;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* 悬浮按钮 & toast */
+.float{position:fixed;right:1rem;bottom:1rem;display:grid;gap:.55rem;z-index:60;}
+.float button{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand);
+  cursor:pointer;font-size:1rem;box-shadow:var(--shadow);display:grid;place-items:center;transition:.2s;opacity:0;pointer-events:none;
+}
+.float button.show{opacity:1;pointer-events:auto;}
+.float button:hover{background:var(--brand);color:#fff;}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="草民影业首页">
+      <span class="dot" aria-hidden="true">影</span>草民影业
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#about">关于草民</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#voices">合作回声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">独立影像 · 全案制作 · 城市叙事</span>
+        <h1 id="heroTitle">草民影业：把普通人放进镜头中央</h1>
+        <p class="lead">草民影业是一家专注真实叙事的独立影像制作公司。我们拍纪录片，也拍短片、品牌影片与人物肖像，从前期调研到后期调色交付，用克制的镜头语言，替街巷里认真生活的人留下可被反复观看的影像。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览草民影业作品</a>
+          <a class="btn btn-ghost" href="#contact">发起项目咨询</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>9</b><span>年影像实践</span></div>
+          <div class="stat"><b>120+</b><span>完成项目</span></div>
+          <div class="stat"><b>26</b><span>城市拍摄足迹</span></div>
+          <div class="stat"><b>48</b><span>合作创作者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1100&q=80" alt="草民影业摄制组在街巷布设机位，记录普通人的日常瞬间" loading="eager" width="1100" height="825">
+        <figcaption class="hero-badge">草民影业 · 城市纪录片现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected Works</span>
+        <h2 id="worksTitle">草民影业影像作品库</h2>
+        <p>按类型与关键词筛选，查看草民影业近年的纪录片、短片、品牌影片与人物纪实。每一部作品都从真实调研开始，镜头始终对准具体的人和具体的处境。</p>
+      </div>
+
+      <div class="search-box" role="search">
+        <label for="kw" class="skip">搜索作品</label>
+        <input id="kw" type="search" placeholder="输入关键词，如：纪录片、夜市、手艺、品牌" autocomplete="off">
+        <button class="btn btn-primary" id="kwBtn" type="button">筛选</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="作品类型筛选">
+        <button class="chip" data-cat="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="纪录片" aria-pressed="false">纪录片</button>
+        <button class="chip" data-cat="短片" aria-pressed="false">短片</button>
+        <button class="chip" data-cat="品牌影片" aria-pressed="false">品牌影片</button>
+        <button class="chip" data-cat="人物纪实" aria-pressed="false">人物纪实</button>
+      </div>
+
+      <p class="result-tip" id="resultTip" aria-live="polite">共 8 部作品</p>
+
+      <div class="grid" id="grid">
+
+        <article class="card" data-cat="纪录片" data-text="夜市 摊主 城市 夜 生活 纪录片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80" alt="草民影业纪录片《夜市十二点》中摊主在灯下备料的场景" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>夜市十二点</h3>
+            <p>跟拍四座城市的夜市摊主，记录他们从支摊到收工的十二小时。草民影业用低照度自然光，把油烟与笑语一并留在画幅里。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="86" aria-label="为《夜市十二点》点赞">♥ <span>86</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短片" data-text="短片 归途 打工 返乡 家庭">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="草民影业短片《归途》里主人公走过清晨公路的画面" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">短片</span>
+            <h3>归途</h3>
+            <p>一名在外务工十年的父亲，带着没寄出的信踏上归乡路。片长十八分钟，全部实景拍摄，片尾留给观众三秒静止的站台。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="64" aria-label="为《归途》点赞">♥ <span>64</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品牌影片" data-text="品牌 影片 手作 茶叶 匠人 工坊">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="草民影业为手作茶坊拍摄的品牌影片中的制茶工坊内景" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">品牌影片</span>
+            <h3>一双手的年份</h3>
+            <p>为老茶坊拍摄的品牌影片，用四代制茶人的手部特写串联时间。草民影业负责脚本、拍摄与整支配色，避免浮夸口号。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="51" aria-label="为《一双手的年份》点赞">♥ <span>51</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物纪实" data-text="人物 纪实 修表 街角 老师傅 影像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="草民影业人物纪实作品记录街角修表师傅伏案工作的画面" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">人物纪实</span>
+            <h3>七点四十的修表铺</h3>
+            <p>一位在街角修了三十年表的师傅。草民影业逐月拍摄同一机位，让光线与皱纹一起变化，呈现一份缓慢的手艺档案。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="73" aria-label="为《七点四十的修表铺》点赞">♥ <span>73</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-text="纪录片 工地 建造 城市 劳动者">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="草民影业纪录片拍摄的城市工地与作业中的建筑工人" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>向上生长</h3>
+            <p>拍摄一栋楼从地基到封顶的过程，也拍下六位工人各自的家庭。草民影业坚持同期声，让钢筋声与人声同时在场。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="92" aria-label="为《向上生长》点赞">♥ <span>92</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短片" data-text="短片 邻里 楼道 社区 记忆 楼">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="草民影业短片《三楼的灯》里的老楼道与窗边灯光" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">短片</span>
+            <h3>三楼的灯</h3>
+            <p>一栋即将改造的老楼，六户人家各自守着一盏灯。草民影业以固定镜头与自然声完成全片，风格克制，情绪饱满。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="45" aria-label="为《三楼的灯》点赞">♥ <span>45</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品牌影片" data-text="品牌 影片 面馆 老字号 烟火 味道">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="草民影业为老面馆拍摄品牌影片时后厨煮面的瞬间" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">品牌影片</span>
+            <h3>一碗面的城市</h3>
+            <p>为老字号面馆拍摄的品牌影片。草民影业把镜头放在汤锅与食客的手上，用近距离的质感替代宏大旁白。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="38" aria-label="为《一碗面的城市》点赞">♥ <span>38</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物纪实" data-text="人物 纪实 教师 乡村 课堂 孩子">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="草民影业人物纪实作品拍摄乡村教室里的教师与孩子" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">人物纪实</span>
+            <h3>黑板前的十九年</h3>
+            <p>记录一位乡村教师十九年的课堂。草民影业多次进驻拍摄，保留孩子真实的朗读声，成片后被多所师范院校用作教学素材。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="57" aria-label="为《黑板前的十九年》点赞">♥ <span>57</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty" id="empty" hidden>没有找到匹配的作品，试试更换关键词或选择「全部」类型。</p>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div>
+        <span class="kicker">About</span>
+        <h2 id="aboutTitle">关于草民影业</h2>
+        <p>草民影业的成立源于一个朴素的念头：值得被拍下来的故事，大多发生在没有聚光灯的地方。我们把工作室安在城市旧街区，团队由导演、摄影、录音、剪辑与后期调色组成，能独立完成从选题调研到成片交付的全流程。</p>
+        <p>我们不追求过度包装的画面，而是先花时间与拍摄对象相处，确认彼此信任之后才开机。这种做法让草民影业的作品节奏偏慢，却常常能在结束后很久仍被记住。</p>
+        <p>除接受委托拍摄外，草民影业也持续运营自有影像计划，定期为独立创作者提供器材与场地支持，促成更多普通人的故事被完整讲述。</p>
+        <ul class="timeline">
+          <li><b>2017 · 工作室成立</b><span>以三人小组起步，拍摄第一部街巷纪录片。</span></li>
+          <li><b>2020 · 纪录片线成型</b><span>完成《夜市十二点》，建立长期跟拍工作方法。</span></li>
+          <li><b>2023 · 品牌影像服务</b><span>为手作、餐饮、文旅品牌提供纪实向品牌影片。</span></li>
+          <li><b>2026 · 开放影像计划</b><span>面向独立创作者开放免费器材与后期协作通道。</span></li>
+        </ul>
+      </div>
+      <figure class="about-img">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="草民影业会议室里讨论分镜的创作团队" loading="lazy" width="900" height="1200">
+      </figure>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2 id="processTitle">草民影业的四段式制作流程</h2>
+        <p>每个项目都按清晰节点推进，让委托方在每一步都知道画面将往哪里去。我们相信流程本身也是一种尊重。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>调研与访谈</h3>
+          <p>先听再拍。草民影业会与拍摄对象进行一到三轮访谈，确定真正值得记录的关系与细节，形成影像调研笔记。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>脚本与分镜</h3>
+          <p>根据调研撰写拍摄脚本与分镜表，明确机位、光线与声音设计，确保现场拍摄有序而不过度依赖排练。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>拍摄与同期声</h3>
+          <p>采用轻量设备进场，尽量不干扰真实场景。录音与摄影同步推进，保留现场环境声，让成片更有呼吸感。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>后期与交付</h3>
+          <p>剪辑、调色、混音一次完成，交付成片与竖版适配版本，并附字幕文件与素材归档说明，便于长期使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="voices" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">合作回声</h2>
+        <p>来自品牌方、导演与拍摄对象的反馈，是衡量草民影业工作是否到位的最直接标准。</p>
+      </div>
+      <div class="voice-grid">
+        <blockquote>
+          他们花了两周只做访谈，开拍时我们几乎忘了摄影机在场。播出后，老顾客说那就是我们店里的样子。
+          <cite>— 某老字号面馆品牌负责人</cite>
+        </blockquote>
+        <blockquote>
+          草民影业对声音的执念让我意外。成片里的环境声不是背景，而是叙事的一部分，观众能听出时间的流动。
+          <cite>— 纪录片联合导演 林栖</cite>
+        </blockquote>
+        <blockquote>
+          第一次接受拍摄很紧张，后来聊得多了，反而愿意把家里的老照片拿给他们看。片子出来，家人看哭了。
+          <cite>— 《七点四十的修表铺》拍摄对象 周师傅</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于草民影业的常见问答</h2>
+        <p>以下问题来自过往项目咨询，欢迎在联系表单中继续补充你的疑问。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>草民影业可以承接哪些类型的影像项目？</summary>
+          <div class="answer"><p>主要承接纪录片、短片、品牌影片与人物纪实四类项目，同时提供素材整理、剪辑重构与调色等后期单项服务。若项目涉及跨区域拍摄，我们会提前评估团队与设备配置。</p></div>
+        </details>
+        <details>
+          <summary>一个项目的周期通常需要多久？</summary>
+          <div class="answer"><p>短片与品牌影片通常在四到六周内完成，含两周调研与访谈；纪录片的周期取决于跟拍时长，常见为两到四个月。草民影业会在立项时提供详细排期表，标注每一处需要委托方配合的节点。</p></div>
+        </details>
+        <details>
+          <summary>拍摄会不会打扰拍摄对象的正常生活？</summary>
+          <div class="answer"><p>我们习惯先相处后开机，团队人数控制在最小规模，尽量使用自然光与现有环境。所有素材使用范围会在拍摄前与对象确认，并尊重其随时叫停的权利。</p></div>
+        </details>
+        <details>
+          <summary>交付包含哪些文件？是否提供竖版适配？</summary>
+          <div class="answer"><p>标准交付包含成片、无损母版、字幕文件与素材归档清单。针对社交平台传播需求，草民影业可同步制作竖版与十五秒、三十秒版本，避免二次裁切造成画面损失。</p></div>
+        </details>
+        <details>
+          <summary>如何与草民影业开始一次合作？</summary>
+          <div class="answer"><p>请通过页面下方的联系表单或电话与我们沟通，说明项目背景、预期时长与预算范围。我们会在两个工作日内回复初步判断，并安排一次免费的需求沟通会。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contactTitle">与草民影业聊聊你的故事</h2>
+        <p>无论你手里是一个尚未成形的念头，还是一份完整的项目需求，我们都愿意先听一听。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>联系信息</h3>
+          <ul>
+            <li><b>工作室</b><span>老城区影像工坊 · 三楼东侧</span></li>
+            <li><b>项目咨询</b><span>138-0000-2026（工作日 10:00–18:00）</span></li>
+            <li><b>商务邮箱</b><span>hello@caominfilm.example</span></li>
+            <li><b>合作方式</b><span>委托拍摄、联合出品、后期单项服务</span></li>
+            <li><b>开放日</b><span>每月最后一个周六，欢迎独立创作者预约</span></li>
+          </ul>
+        </div>
+        <form class="contact-card" id="cForm" novalidate>
+          <h3>发送项目需求</h3>
+          <div class="form-row">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="怎么称呼你" required>
+          </div>
+          <div class="form-row">
+            <label for="email">联系方式</label>
+            <input id="email" name="email" type="email" placeholder="邮箱或手机号" required>
+          </div>
+          <div class="form-row">
+            <label for="msg">项目简述</label>
+            <textarea id="msg" name="msg" rows="4" placeholder="拍摄对象、类型、预期时长与时间计划" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>草民影业</h4>
+        <p>独立影像制作公司，专注纪录片、短片、品牌影片与人物纪实，以真实视角讲述普通人的故事。</p>
+      </div>
+      <div>
+        <h4>作品分类</h4>
+        <a href="#works">纪录片</a>
+        <a href="#works">短片</a>
+        <a href="#works">品牌影片</a>
+        <a href="#works">人物纪实</a>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <a href="#about">关于草民影业</a>
+        <a href="#process">制作流程</a>
+        <a href="#voices">合作回声</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h4>合作</h4>
+        <a href="#contact">项目咨询</a>
+        <a href="#contact">后期服务</a>
+        <a href="#contact">开放影像计划</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 草民影业 · 保留所有权利</span>
+      <span>关键词：草民影业 · 独立影像制作</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float">
+  <button id="topBtn" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+  <button id="copyBtn" type="button" aria-label="复制页面链接" title="复制页面链接">⧉</button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"草民影业",
+  "alternateName":"Caomin Film",
+  "description":"草民影业是专注纪录片、短片、品牌影片与人物纪实的独立影像制作公司，以真实视角讲述普通人的故事。",
+  "url":"https://www.caominfilm.example/",
+  "email":"hello@caominfilm.example",
+  "telephone":"138-0000-2026",
+  "foundingDate":"2017",
+  "areaServed":"中国",
+  "knowsAbout":["纪录片拍摄","短片创作","品牌影片","人物纪实","后期制作"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"草民影业",
+  "url":"https://www.caominfilm.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.caominfilm.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* 作品筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var kwInput = document.getElementById('kw');
+  var kwBtn = document.getElementById('kwBtn');
+  var tip = document.getElementById('resultTip');
+  var empty = document.getElementById('empty');
+  var currentCat = '全部';
+
+  function applyFilter(){
+    var kw = (kwInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentCat === '全部') || (cat === currentCat);
+      var okKw = (kw === '') || (text.indexOf(kw) > -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    tip.textContent = '共 ' + shown + ' 部作品' + (kw ? '，关键词：' + kwInput.value.trim() : '');
+    empty.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentCat = chip.getAttribute('data-cat');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  kwBtn.addEventListener('click', applyFilter);
+  kwInput.addEventListener('input', applyFilter);
+  kwInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 1800);
+  }
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('on');
+      n = liked ? n + 1 : n - 1;
+      span.textContent = n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 回到顶部 & 复制链接 */
+  var topBtn = document.getElementById('topBtn');
+  var copyBtn = document.getElementById('copyBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); })
+        .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('页面链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 联系表单 */
+  var form = document.getElementById('cForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var email = form.email.value.trim();
+    var msg = form.msg.value.trim();
+    if(!name || !email || !msg){
+      formMsg.style.color = '#c1452b';
+      formMsg.textContent = '请完整填写称呼、联系方式与项目简述。';
+      return;
+    }
+    if(!/^([^@\s]+@[^@\s]+\.[^@\s]+|\d{7,15})$/.test(email)){
+      formMsg.style.color = '#c1452b';
+      formMsg.textContent = '请填写有效的邮箱或手机号。';
+      return;
+    }
+    formMsg.style.color = '#0f6d6a';
+    formMsg.textContent = '需求已收到，草民影业会在两个工作日内回复你。';
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
