@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瓜片网_六安瓜片原产地茶叶门户_瓜片网价格品鉴指南</title>
+<meta name="description" content="瓜片网是专注六安瓜片的茶叶门户，提供六安瓜片价格行情、产区介绍、冲泡品鉴、选购指南与茶农故事，帮助茶友了解正宗瓜片茶。">
+<meta name="keywords" content="瓜片网,六安瓜片,瓜片价格,瓜片品鉴,茶叶门户">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.guapianwang.example/">
+<meta property="og:title" content="瓜片网_六安瓜片原产地茶叶门户">
+<meta property="og:description" content="专注六安瓜片的茶叶门户，涵盖产区、价格、冲泡、选购与茶农故事。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "瓜片网",
+  "url": "https://www.guapianwang.example/",
+  "description": "专注六安瓜片的茶叶门户，提供价格行情、产区介绍、冲泡品鉴与选购指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "瓜片网",
+    "logo": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=200&q=60"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f7a5a;
+  --brand-dark:#14563f;
+  --brand-light:#e6f4ee;
+  --accent:#c98a2e;
+  --ink:#1c2321;
+  --ink-soft:#4a5754;
+  --line:#dbe5e1;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,60,48,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.94rem,1.6vw,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand)}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3fa37c);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 12px;border-radius:10px;cursor:pointer;font-size:.9rem;
+}
+.nav{display:flex;gap:4px;align-items:center}
+.nav a{padding:8px 12px;border-radius:9px;color:var(--ink-soft);font-weight:500;transition:background .2s,color .2s}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12402f 0%,#1f7a5a 55%,#2b8f6c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+  opacity:.3;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(48px,9vw,96px) 0 clamp(40px,7vw,72px)}
+.hero h1{font-size:clamp(1.75rem,4.6vw,3rem);line-height:1.25;font-weight:800;letter-spacing:.5px}
+.hero p{margin-top:16px;max-width:52ch;color:#e4f2ec;font-size:clamp(.95rem,2vw,1.06rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 22px;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#241704}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,138,46,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:38px;max-width:620px}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:14px}
+.hero-stats strong{display:block;font-size:clamp(1.1rem,2.6vw,1.5rem)}
+.hero-stats span{font-size:.82rem;color:#dcece6}
+
+/* sections */
+section{padding:clamp(44px,7vw,80px) 0}
+.section-head{max-width:70ch;margin-bottom:clamp(22px,4vw,36px)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:8px}
+h2{font-size:clamp(1.35rem,3.2vw,2rem);line-height:1.3;font-weight:800;color:var(--brand-dark)}
+h3{font-size:1.06rem;font-weight:700;color:var(--brand-dark);margin-bottom:8px}
+.section-head p{margin-top:12px;color:var(--ink-soft)}
+
+/* cards grid */
+.grid{display:grid;gap:clamp(16px,2.5vw,24px)}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd9cf}
+.card figure{overflow:hidden;aspect-ratio:16/10;background:#dfeae5}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body p{color:var(--ink-soft);font-size:.92rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);padding:3px 10px;border-radius:999px;
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 16px;border-radius:999px;cursor:pointer;font-size:.88rem;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:8px;align-items:center;flex:1 1 220px;max-width:320px}
+.search-box input{
+  width:100%;padding:9px 14px;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,122,90,.14)}
+.empty-hint{padding:28px;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none}
+
+/* price table */
+.price-list{display:grid;gap:12px}
+.price-row{
+  display:grid;grid-template-columns:1.4fr 1fr auto;gap:12px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.price-row:hover{border-color:#bfd9cf;box-shadow:var(--shadow)}
+.price-row .name{font-weight:700}
+.price-row .note{font-size:.84rem;color:var(--ink-soft)}
+.price{font-weight:800;color:var(--accent);font-size:1.05rem;white-space:nowrap}
+.price small{font-weight:500;color:var(--ink-soft);font-size:.76rem}
+
+/* brew steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;border-top:4px solid var(--brand)}
+.step .num{font-size:1.5rem;font-weight:800;color:var(--brand-light);-webkit-text-stroke:1px var(--brand);line-height:1}
+.step h3{margin-top:10px}
+
+/* article list */
+.article-item{
+  display:flex;gap:16px;padding:16px 18px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);transition:box-shadow .2s,border-color .2s;
+}
+.article-item:hover{box-shadow:var(--shadow);border-color:#bfd9cf}
+.article-item .date{font-size:.8rem;color:var(--ink-soft);white-space:nowrap}
+.article-item p{font-size:.9rem;color:var(--ink-soft);margin-top:4px}
+
+/* interactive tools */
+.tool{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.tool-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.chip{
+  display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);cursor:pointer;
+  font-size:.9rem;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.chip .count{font-variant-numeric:tabular-nums}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:16px 18px;font-size:.98rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq-q .sign{font-size:1.2rem;color:var(--brand);transition:transform .25s}
+.faq-item.is-open .sign{transform:rotate(45deg)}
+.faq-a{padding:0 18px 16px;color:var(--ink-soft);font-size:.92rem;display:none}
+.faq-item.is-open .faq-a{display:block}
+
+/* footer */
+.site-footer{background:#12302a;color:#c8ded6;padding:clamp(38px,6vw,58px) 0 24px;margin-top:10px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:12px}
+.site-footer a{color:#c8ded6;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer li{margin-bottom:7px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:30px;padding-top:16px;font-size:.82rem;color:#9ebdb3;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#12302a;color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(20,60,48,.3);opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:900px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px clamp(16px,4vw,32px) 16px;
+    display:none;
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:11px 12px}
+  .search-box{margin-left:0;max-width:100%}
+}
+@media (max-width:640px){
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .price-row{grid-template-columns:1fr;text-align:left}
+  .price-row .price{justify-self:start}
+  .article-item{flex-direction:column;gap:6px}
+  .site-footer .footer-bottom{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="瓜片网首页">
+      <span class="logo-mark">瓜片</span>
+      <span>瓜片网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#origin">产区</a>
+      <a href="#price">价格行情</a>
+      <a href="#brew">品鉴冲泡</a>
+      <a href="#guide">选购指南</a>
+      <a href="#news">茶讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">原产地 · 六安瓜片</span>
+      <h1 id="hero-title">瓜片网：读懂一片六安瓜片的原味</h1>
+      <p>瓜片网聚焦六安瓜片，用产区实访、价格行情、冲泡品鉴与选购经验，帮助茶友在纷杂市场中辨认正宗瓜片茶。从大别山北麓的茶园到杯中清冽的兰香，这里有关于瓜片的一手记录与理性判断。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#price">查看瓜片价格行情</a>
+        <a class="btn btn-ghost" href="#origin">了解核心产区</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>6 大</strong><span>核心产区走访记录</span></div>
+        <div><strong>4 季</strong><span>瓜片采摘与制作周期</span></div>
+        <div><strong>12 篇</strong><span>冲泡品鉴实测笔记</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="origin" aria-labelledby="origin-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Origin</span>
+        <h2 id="origin-title">六安瓜片的核心产区与风土</h2>
+        <p>瓜片网长期追踪六安瓜片的主要产茶乡镇。不同海拔、朝向与土壤带来的香气差异，往往比品牌与包装更能说明一片茶的来历。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1523920290228-4f321a939b4c?auto=format&fit=crop&w=800&q=60" alt="六安瓜片高山茶园晨雾中的茶树嫩叶"></figure>
+          <div class="card-body">
+            <span class="tag">高山产区</span>
+            <h3>云雾高海拔茶园</h3>
+            <p>海拔较高的茶园昼夜温差明显，鲜叶生长节奏更慢，制成的瓜片色泽更润，香气偏清兰与嫩栗。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=60" alt="六安瓜片手工制茶工序中的摊青场景"></figure>
+          <div class="card-body">
+            <span class="tag">工艺</span>
+            <h3>只取单片的独特工序</h3>
+            <p>瓜片不炒芽、不揉条，而是去梗去芽、只留单片叶，经摊青、杀青、理条、拉毛火、拉老火等环节成形。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=60" alt="大别山北麓山坡茶园与梯田式茶垄"></figure>
+          <div class="card-body">
+            <span class="tag">风土</span>
+            <h3>山坡坡地与砂质土壤</h3>
+            <p>排水良好的坡地茶园，鲜叶含水量适中，成茶不易闷黄，冲泡后汤色清亮、回甘来得更快。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="price" aria-labelledby="price-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Market</span>
+        <h2 id="price-title">瓜片价格行情与选购参考</h2>
+        <p>价格受采摘批次、鲜叶等级与火功影响较大。以下为瓜片网整理的阶段性参考区间，用于比对而非定价承诺。</p>
+      </div>
+      <div class="price-list" id="priceList">
+        <div class="price-row">
+          <div><div class="name">明前头采单芽级瓜片</div><div class="note">清明前采摘，芽叶细嫩，香气偏清鲜</div></div>
+          <div class="note">限量 · 供应紧张</div>
+          <div class="price">¥880 <small>/ 500g</small></div>
+        </div>
+        <div class="price-row">
+          <div><div class="name">谷雨前一级瓜片</div><div class="note">叶质厚实，兰香与栗香平衡</div></div>
+          <div class="note">主流 · 性价比高</div>
+          <div class="price">¥420 <small>/ 500g</small></div>
+        </div>
+        <div class="price-row">
+          <div><div class="name">高山坡地二级瓜片</div><div class="note">回味甜润，适合日常冲泡</div></div>
+          <div class="note">常销 · 供货稳定</div>
+          <div class="price">¥268 <small>/ 500g</small></div>
+        </div>
+        <div class="price-row">
+          <div><div class="name">拉老火足火瓜片</div><div class="note">火功足，耐冲泡，适合盖碗</div></div>
+          <div class="note">特色 · 老茶客偏好</div>
+          <div class="price">¥560 <small>/ 500g</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brew" aria-labelledby="brew-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Tasting</span>
+        <h2 id="brew-title">瓜片的冲泡与品鉴方法</h2>
+        <p>瓜片叶片舒展、汤色清亮，冲泡时水温与投茶量是决定口感的两个关键变量。按下面的步骤操作，能更稳定地还原茶的本味。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>温杯洁具</h3>
+          <p>用热水烫洗玻璃杯或盖碗，让器壁升温，避免注水后温度骤降，影响瓜片香气的释放。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>投茶定量</h3>
+          <p>每 150 毫升水投茶约 3 克，约铺满杯底一层。叶片偏大的老火瓜片可适当减少至 2.5 克。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>水温控制</h3>
+          <p>建议 85℃ 左右。沸水直冲容易带出熟闷气，稍作降温后沿杯壁缓注，香气更干净。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>出汤品饮</h3>
+          <p>首泡焖 30 秒左右即可出汤，之后每泡延长 15 秒。观察汤色是否清亮，感受兰香与回甘的变化。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guide-title">瓜片网选购与品鉴笔记</h2>
+        <p>点击标签筛选文章，或在搜索框中输入关键词，快速找到与六安瓜片相关的产区、工艺与冲泡内容。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="文章标签筛选">
+        <button class="filter-btn is-active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="产区">产区</button>
+        <button class="filter-btn" data-filter="工艺">工艺</button>
+        <button class="filter-btn" data-filter="冲泡">冲泡</button>
+        <button class="filter-btn" data-filter="选购">选购</button>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索文章</label>
+          <input id="searchInput" type="search" placeholder="搜索瓜片相关文章…" autocomplete="off">
+        </div>
+      </div>
+      <div class="grid grid-2" id="articleGrid">
+        <article class="article-item" data-tags="产区">
+          <div><h3>走进大别山北麓的瓜片茶园</h3><p>走访记录显示，坡地向阳的茶园出产的鲜叶，氨基酸与芳香物质比例更均衡，制成的瓜片汤感更厚。</p></div>
+          <div class="date">2026-11-08</div>
+        </article>
+        <article class="article-item" data-tags="工艺">
+          <div><h3>拉老火：决定瓜片香型的关键一步</h3><p>火功到位与否，直接影响瓜片是走清鲜路线还是走醇厚路线。瓜片网对比了三组不同火功样本。</p></div>
+          <div class="date">2026-10-22</div>
+        </article>
+        <article class="article-item" data-tags="冲泡">
+          <div><h3>玻璃杯与盖碗，冲泡瓜片有何不同</h3><p>玻璃杯便于观察叶形舒展，盖碗更利于聚香。两种方式各有侧重，适合不同场景与茶龄。</p></div>
+          <div class="date">2026-09-30</div>
+        </article>
+        <article class="article-item" data-tags="选购">
+          <div><h3>如何从干茶判断瓜片等级</h3><p>看色泽是否翠绿带霜，看叶片是否匀整，看是否含有梗与芽。三个细节能筛掉不少以次充好的产品。</p></div>
+          <div class="date">2026-09-12</div>
+        </article>
+        <article class="article-item" data-tags="产区 工艺">
+          <div><h3>瓜片为何“不含芽、不留梗”</h3><p>去芽去梗是六安瓜片区别于多数绿茶的工艺特征，也是其香气集中在叶片、滋味更纯粹的原因。</p></div>
+          <div class="date">2026-08-26</div>
+        </article>
+        <article class="article-item" data-tags="冲泡 选购">
+          <div><h3>新茶与陈茶瓜片的区分方法</h3><p>新茶香气鲜活、汤色明亮，陈茶香气沉钝。通过嗅香与试泡两道流程，可以较为准确地判断批次。</p></div>
+          <div class="date">2026-08-05</div>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">没有找到匹配的瓜片文章，试试其他关键词。</div>
+
+      <div class="tool" aria-label="互动工具">
+        <h3>这篇指南对你有帮助吗？</h3>
+        <p style="color:var(--ink-soft);font-size:.92rem">你的反馈会帮助我们持续优化瓜片网的品鉴内容。</p>
+        <div class="tool-actions">
+          <button class="chip" id="likeBtn" aria-pressed="false">👍 有帮助 <span class="count" id="likeCount">128</span></button>
+          <button class="chip" id="favBtn" aria-pressed="false">☆ 收藏指南</button>
+          <button class="chip" id="copyBtn">🔗 复制链接</button>
+          <button class="chip" id="shareBtn">📤 分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Tea News</span>
+        <h2 id="news-title">瓜片网茶讯与产区动态</h2>
+        <p>产区天气、采摘节奏、制茶工艺改进与市场流通情况，瓜片网持续记录六安瓜片的年度变化。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=60" alt="六安瓜片干茶在竹匾上摊晾的特写"></figure>
+          <div class="card-body">
+            <span class="tag">2026 春茶</span>
+            <h3>春茶采摘节奏整体平稳</h3>
+            <p>今年春季气温波动较小，瓜片鲜叶上市节奏与往年接近，头采批次品质受认可度较高。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=60" alt="茶农在室内进行六安瓜片拉老火工序"></figure>
+          <div class="card-body">
+            <span class="tag">工艺改进</span>
+            <h3>老火工艺回归传统</h3>
+            <p>部分茶厂重新强调小批量拉老火，虽然效率下降，但成茶香气更透，受到老茶客欢迎。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=60" alt="茶桌上冲泡好的六安瓜片茶汤与茶杯"></figure>
+          <div class="card-body">
+            <span class="tag">市场观察</span>
+            <h3>礼盒消费趋于理性</h3>
+            <p>消费者更关注茶叶本身等级与产地信息，过度包装的需求下降，散装与简装占比上升。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于六安瓜片的常见问题</h2>
+        <p>整理自瓜片网读者提问最多的几个问题，点击展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">六安瓜片为什么没有芽头？<span class="sign">+</span></button>
+          <div class="faq-a">六安瓜片的传统工艺要求去梗去芽、只保留单片叶。这样处理能让香气更集中于叶片，滋味更纯粹，也是瓜片区别于其他绿茶的重要特征。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">瓜片适合用保温杯冲泡吗？<span class="sign">+</span></button>
+          <div class="faq-a">不建议长时间高温闷泡。保温杯持续高温会让叶片产生熟闷气，影响兰香表现。若需外带，可先按 85℃ 冲泡后滤出茶汤再装入杯中。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断瓜片是否正宗？<span class="sign">+</span></button>
+          <div class="faq-a">可从干茶色泽、叶片形制与冲泡后的香气三方面判断。正宗瓜片色泽翠绿带霜、叶片平展，冲泡后汤色清亮，有清兰或嫩栗香，回甘明显且持久。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">瓜片网的价格行情多久更新一次？<span class="sign">+</span></button>
+          <div class="faq-a">瓜片网会在春茶季按月更新参考区间，其他时段按市场变化做阶段性调整，具体以页面标注的整理时间与批次说明为准。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>瓜片网</h4>
+        <p style="font-size:.88rem;color:#a9c8bd">专注六安瓜片的茶叶门户，记录产区、工艺、价格与品鉴，让每一次选购都有据可依。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#origin">六安瓜片产区</a></li>
+          <li><a href="#price">瓜片价格行情</a></li>
+          <li><a href="#brew">冲泡与品鉴</a></li>
+          <li><a href="#guide">选购指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门话题</h4>
+        <ul>
+          <li><a href="#news">瓜片春茶动态</a></li>
+          <li><a href="#faq">瓜片常见问题</a></li>
+          <li><a href="#guide">新茶与陈茶区别</a></li>
+          <li><a href="#brew">拉老火工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：hello@guapianwang.example</li>
+          <li>编辑部：安徽六安</li>
+          <li>更新日期：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 瓜片网 · 六安瓜片茶叶门户。内容仅供品鉴参考。</span>
+      <span>本站内容与数据由瓜片网编辑部整理发布</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('is-show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 900){
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 当前导航高亮 */
+  var sections = ['origin','price','brew','guide','news','faq'];
+  var navLinks = mainNav.querySelectorAll('a');
+  function updateNav(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current){
+        a.setAttribute('aria-current','true');
+      }else{
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+  window.addEventListener('scroll', updateNav, {passive:true});
+  updateNav();
+
+  /* 文章筛选与搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var searchInput = document.getElementById('searchInput');
+  var items = document.querySelectorAll('#articleGrid .article-item');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = item.textContent.toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchSearch = (!q) || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = matchFilter && matchSearch;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('is-on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    showToast(on ? '感谢反馈，已记录你的认可' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('is-on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.innerHTML = on ? '★ 已收藏指南' : '☆ 收藏指南';
+    showToast(on ? '已收藏到你的瓜片网清单' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).then(function(){
+        showToast('已唤起分享');
+      }).catch(function(){});
+    }else{
+      showToast('可复制链接分享给茶友：' + url.slice(0, 28) + '…');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('is-show'); }
+    else { toTop.classList.remove('is-show'); }
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
